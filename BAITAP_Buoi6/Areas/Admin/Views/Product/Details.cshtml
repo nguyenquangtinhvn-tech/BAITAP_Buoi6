@@ -1,0 +1,18 @@
+﻿@model BAITAP_Buoi6.Models.Product
+
+@{
+    ViewData["Title"] = "Chi tiết sản phẩm";
+}
+
+<div class="card shadow-sm border-0 rounded-4">
+    <div class="card-body p-4">
+        <h2 class="mb-4">Chi tiết sản phẩm</h2>
+
+        <p><strong>Tên sản phẩm:</strong> @Model.Name</p>
+        <p><strong>Giá:</strong> @Model.Price</p>
+        <p><strong>Mô tả:</strong> @Model.Description</p>
+        <p><strong>Chủ đề:</strong> @Model.Category?.Name</p>
+
+        <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+    </div>
+</div>
